@@ -1,6 +1,6 @@
-****基于芋道框架开发的bom版本管理后端
+**** 基于芋道框架开发的bom版本管理后端
 -------------------------------------------------------------------------------
-前端地址:[前端地址](https://github.com/yj17784752401/yudao-bom-fronted/edit/master/)
+前端地址: https://github.com/yj17784752401/yudao-bom-fronted/edit/master/)
 
 建议先参考官网先启动上后端，jdk,springboot参考官网版本。
 
