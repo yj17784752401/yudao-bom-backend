@@ -1,6 +1,11 @@
 server:
   port: 48080
-
+yudao:
+  tenant:
+    enable: false   # 关闭多租户
+#logging:
+#  level:
+#    org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping: TRACE
 --- #################### 数据库相关配置 ####################
 spring:
   autoconfigure:
